@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="dashboardAnchorID" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" style="-fx-background-color: linear-gradient(to right, #0f2027, #203a43, #2c5364);;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.myfinal.controller.LoggingController">
+   <children>
+      <VBox layoutX="1041.0" layoutY="383.0" prefHeight="75.0" prefWidth="200.0" spacing="24.0" AnchorPane.leftAnchor="950.0" AnchorPane.rightAnchor="0.0">
+         <children>
+            <TextField fx:id="fxusername" opacity="0.6" prefHeight="48.0" prefWidth="334.0" promptText="User Name" />
+            <PasswordField fx:id="fxpassword" opacity="0.6" prefHeight="26.0" prefWidth="327.0" promptText="password" />
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onactionlogin" text="LOGIN" VBox.vgrow="ALWAYS">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+         </children>
+         <padding>
+            <Insets left="50.0" right="50.0" />
+         </padding>
+      </VBox>
+      <ImageView fitHeight="64.0" fitWidth="386.0" layoutX="984.0" layoutY="27.0" pickOnBounds="true" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="30.0">
+         <image>
+            <Image url="@../image/brand-logo.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="840.0" fitWidth="950.0" pickOnBounds="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@../image/login-bg-img.jpg" />
+         </image>
+         <viewport>
+            <Rectangle2D />
+         </viewport>
+      </ImageView>
+   </children>
+</AnchorPane>
